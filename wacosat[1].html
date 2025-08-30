@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WACOSAT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('NM.jpg') no-repeat center center/cover;
+      color: white;
+    }
+
+    header {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #ffeb3b;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    section {
+      display: none;
+      padding: 60px 20px;
+      min-height: 100vh;
+      background: rgba(0,0,0,0.6);
+    }
+
+    section.active {
+      display: block;
+    }
+
+    /* ===== GENERAL CARD STYLE ===== */
+    .highlight-box {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 15px;
+      width: 320px;
+      margin: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      text-align: left;
+    }
+
+    .highlight-box h3 {
+      color: #4cafef;
+      margin-bottom: 10px;
+    }
+
+    .highlight-box ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .highlight-box ul li {
+      margin: 8px 0;
+      color: #ddd;
+    }
+
+    .flex-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .section-image {
+      max-width: 400px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+
+    /* ===== HOME SECTION ===== */
+    #home {
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffeb3b;
+    }
+
+    #home p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #f0f0f0;
+    }
+
+    .home-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .home-gallery img {
+      width: 250px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      background: rgba(0,0,0,0.7);
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>West African College Of science, Art, And Technolog</h1>
+    <nav>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('about')">About</a>
+      <a href="#" onclick="showSection('programs')">Programs</a>
+      <a href="#" onclick="showSection('staff')">Staff</a>
+      <a href="#" onclick="showSection('gallery')">Gallery</a>
+      <a href="#" onclick="showSection('contact')">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home" class="active">
+    <h1>Welcome to Wacosat</h1>
+    <p>
+      At <strong>West African College Of science, Art, And Technology</strong>, we don’t just teach—we inspire. 
+      Our mission is to create a nurturing environment where every child feels valued, 
+      motivated, and empowered to achieve greatness. With a blend of academic excellence, 
+      character building, and real-world skills, we prepare our students not only for exams, 
+      but for life.
+    </p>
+
+    <div class="flex-container">
+      <div class="highlight-box">
+        <h3>🌟 Why Choose Us?</h3>
+        <ul>
+          <li>Excellence in Education – Programs that challenge and inspire.</li>
+          <li>Dedicated Teachers – Passionate, experienced, and supportive.</li>
+          <li>Holistic Learning – Science, arts, sports & leadership training.</li>
+          <li>Safe & Supportive Environment – Every child is valued.</li>
+          <li>Future-Ready Skills – Technology, creativity, and innovation.</li>
+        </ul>
+      </div>
+
+      <div class="highlight-box">
+        <h3>📚 What We Offer</h3>
+        <ul>
+          <li>Strong academic curriculum with modern standards.</li>
+          <li>Extracurricular activities to build confidence and leadership.</li>
+          <li>Modern classrooms, digital tools, and science labs.</li>
+          <li>Sports and cultural programs to inspire students.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="home-gallery">
+      <img src="school1.jpg" alt="School Front View">
+      <img src="school2.jpg" alt="Classroom">
+      <img src="school3.jpg" alt="Playground">
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Since our founding, <strong>West African College Of science, Art, And Technology</strong> has stood as a beacon of academic 
+      excellence and character development. We believe education is more than just knowledge; 
+      it’s about shaping responsible leaders, creative thinkers, and compassionate citizens.  
+    </p>
+    <div class="flex-container">
+      <div class="highlight-box">
+        <h3>🏫 Our Mission</h3>
+        <ul>
+          <li>Provide quality education accessible to all.</li>
+          <li>Empower students with confidence and self-discipline.</li>
+          <li>Promote values of respect, responsibility, and integrity.</li>
+        </ul>
+      </div>
+      <div class="highlight-box">
+        <h3>🎯 Our Vision</h3>
+        <ul>
+          <li>To be a center of academic innovation.</li>
+          <li>To prepare students for global opportunities.</li>
+          <li>To nurture leaders who transform society.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="home-gallery">
+      <img src="school1.jpg" alt="School Front View">
+      <img src="school2.jpg" alt="Classroom">
+      <img src="school3.jpg" alt="Playground">
+      <img src="school4.jpg" alt="School Front View">
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMS SECTION ===== -->
+  <section id="programs">
+    <h2>Our Programs</h2>
+    <p>
+      We offer a wide range of programs designed to meet every student’s passion, curiosity, 
+      and career ambition. Whether in academics, arts, or sports, we ensure a balanced and 
+      holistic growth path.  
+    </p>
+    <div class="flex-container">
+      <div class="highlight-box">
+        <h3>📖 Academics</h3>
+        <ul>
+          <li>Primary & Secondary education aligned to global standards.</li>
+          <li>Science, Technology, Engineering & Math (STEM) focus.</li>
+          <li>Arts & Humanities programs encouraging creativity.</li>
+        </ul>
+      </div>
+      <div class="highlight-box">
+        <h3>⚽ Beyond the Classroom</h3>
+        <ul>
+          <li>Sports programs for fitness, teamwork, and discipline.</li>
+          <li>Clubs and societies (debate, science, music, arts).</li>
+          <li>Community service and leadership training.</li>
+        </ul>
+      </div>
+    </div>
+    <img src="school-program.jpg" alt="Our Programs" class="section-image">
+  </section>
+
+  <!-- ===== STAFF SECTION ===== -->
+  <section id="staff">
+    <h2>Meet Our Staff</h2>
+    <p>
+      Our dedicated staff are the heart of our school. With a perfect mix of experience, 
+      passion, and commitment, they go above and beyond to ensure every student feels supported 
+      and motivated to reach their full potential.
+    </p>
+    <div class="flex-container">
+      <div class="highlight-box">
+        <h3>👩‍🏫 Teachers</h3>
+        <ul>
+          <li>Experienced educators in every subject.</li>
+          <li>Passionate about interactive and modern teaching.</li>
+          <li>Committed to each student’s success.</li>
+        </ul>
+      </div>
+      <div class="highlight-box">
+        <h3>👨‍💼 Support Staff</h3>
+        <ul>
+          <li>Administrative staff ensuring smooth operations.</li>
+          <li>Counselors and mentors for guidance and well-being.</li>
+          <li>Security and health staff for student safety.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="home-gallery">
+      <img src="school-staff.jpg" alt="Classroom">
+        <img src="school-staff13.jpg" alt="Classroom">
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Explore moments of joy, learning, and growth captured across the school.</p>
+    <div class="home-gallery">
+      <img src="school-staff1.jpg" alt="School Front View">
+      <img src="school-staff2.jpg" alt="Classroom">
+      <img src="school-staff3.jpg" alt="Playground">
+      <img src="school-staff4.jpg" alt="School Front View">
+       <img src="school-staff5.jpg" alt="School Front View">
+      <img src="school-staff6.jpg" alt="Classroom">
+      <img src="school-staff7.jpg" alt="Playground">
+      <img src="school-staff8.jpg" alt="School Front View">
+       <img src="school-staff9.jpg" alt="School Front View">
+      <img src="school-staff10.jpg" alt="Classroom">
+      <img src="school-staff11.jpg" alt="School Front View">
+      <img src="school-staff12.jpg" alt="Classroom">
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+<center>  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 Email: info@westafricancollege49@gmail.com</p>
+    <p>📞 Phone: +237 675766174</p>
+    <p>📞 Phone: +237 678231810</p>
+    <p>📞 Phone: +237 673587659</p>
+    <p>📧 Open hours: From 7Am TO 5Pm </p>
+
+  </section></center>
+
+  <footer>
+    <p>&copy; 2025/2026 West African College of science, Art And Technology . All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(sectionId).classList.add("active");
+    }
+  </script>
+</body>
+</html>
